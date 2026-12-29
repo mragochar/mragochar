@@ -1,6 +1,6 @@
 ### Hi there 👋, I'm Anup Adhikari, Welcome to my GitHub page!
 
-I'm an Aspiring DevOps Engineer focused on building automated cloud infrastructure and CI/CD pipelines that make software releases and delivery faster and more reliable. I write about what I build and learn in my website [devstuffs blogs](devstuffs.com/blog).
+I'm an Aspiring DevOps Engineer focused on building automated cloud infrastructure and CI/CD pipelines that make software releases and delivery faster and more reliable. I write about what I build and learn in my website [devstuffs blogs](https://devstuffs.com/blog).
 
 Recent DevOps Project Repos: [deployed three-tier app in EKS](https://github.com/vori-health-preparation/jerney-blogging-app), [reusable GitHub workflows](https://github.com/vori-health-preparation/reusable-workflows), [aws connect terraform module](https://github.com/vori-health-preparation/terraform-aws-modules)
 
