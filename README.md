@@ -6,4 +6,6 @@ Recent DevOps Project Repos: [deployed three-tier app in EKS](https://github.com
 
 Core Skills: Kubernetes, Terraform, GitHub Actions, AWS, Python, Bash
 
+Currently: Exploring Open Source Observability platforms and AI-assisted DevOps
+
 Reach me: [LinkedIn](https://www.linkedin.com/in/anup-adhikari-devops/)
